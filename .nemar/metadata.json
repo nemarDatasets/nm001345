@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kashevnik, Alexey": {
+      "orcid": "0000-0001-6503-1447"
+    },
+    "Glekler, Eduard": {
+      "orcid": "0000-0002-6624-7570"
+    },
+    "Nekrasova, Elena": {},
+    "Brak, Ivan": {},
+    "Shoshina, Irina": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15438513",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001345",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001345",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A simultaneous electroencephalography, electrocardiography, and RGB video dataset of yoga practicioners during concentration and mind wandering tasks (volume 7)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.55 GB (10 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted EEG dataset of yoga practitioners recorded simultaneously with electrocardiography and RGB video during concentration and mind wandering tasks. This volume (7) contains 4 BrainVision recordings from 2 subject labels, totaling about 3.1 hours, sampled at 2048 Hz. It is a signal-identical conversion of the upstream Zenodo release.",
+  "methods_description": "EEG and ECG were recorded with a Brain Products system at a 2048 Hz sampling rate in BrainVision format, alongside RGB video, during concentration and mind wandering tasks (rec001-rec003). The BIDS conversion preserved the signal values, and markers were also listed in events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "yoga"
+    },
+    {
+      "term": "mind wandering"
+    },
+    {
+      "term": "concentration"
+    },
+    {
+      "term": "RGB video"
+    }
+  ],
+  "source_hash": "c7eff4b4354df2bc24a74d62094123f14f469d0fbdf20d70d7912321323ba814"
+}
