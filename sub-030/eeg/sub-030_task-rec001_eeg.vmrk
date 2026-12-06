@@ -1,0 +1,45 @@
+BrainVision Data Exchange Marker File, Version 1.0
+; Data created by EEMAGINE EEG Data Exporter
+
+[Common Infos]
+DataFile=sub-030_task-rec001_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+; <Size in data points>, <Channel number (0 = marker is related to all channels)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=New Segment,,1,1,0,19000101000000000000
+Mk2=Marker,Impedance,0,1,0
+Mk3=Stimulus,s3001,69659,1,0
+Mk4=Stimulus,s3001,79934,1,0
+Mk5=Stimulus,s3001,86110,1,0
+Mk6=Stimulus,s3001,209020,1,0
+Mk7=Stimulus,s3001,215196,1,0
+Mk8=Stimulus,s3001,338105,1,0
+Mk9=Stimulus,s3001,344282,1,0
+Mk10=Stimulus,s3001,467189,1,0
+Mk11=Stimulus,s3001,473369,1,0
+Mk12=Stimulus,s3001,618873,1,0
+Mk13=Stimulus,s3001,1847614,1,0
+Mk14=Stimulus,s3001,1868170,1,0
+Mk15=Stimulus,s3001,3711287,1,0
+Mk16=Stimulus,s3001,3727807,1,0
+Mk17=Stimulus,s3001,3744557,1,0
+Mk18=Stimulus,s3001,3746716,1,0
+Mk19=Stimulus,s3001,4616787,1,0
+Mk20=Stimulus,s3001,4618921,1,0
+Mk21=Stimulus,s3001,4832429,1,0
+Mk22=Stimulus,s3001,4834568,1,0
+Mk23=Stimulus,s3001,4893630,1,0
+Mk24=Stimulus,s3001,4895937,1,0
+Mk25=Stimulus,s3001,4910695,1,0
+Mk26=Stimulus,s3001,4923085,1,0
+Mk27=Stimulus,s3001,4929263,1,0
+Mk28=Stimulus,s3001,5052175,1,0
+Mk29=Stimulus,s3001,5058350,1,0
+Mk30=Stimulus,s3001,5181257,1,0
+Mk31=Stimulus,s3001,5187433,1,0
+Mk32=Stimulus,s3001,5310345,1,0
+Mk33=Stimulus,s3001,5316522,1,0
+Mk34=Marker,Impedance,5494921,1,0

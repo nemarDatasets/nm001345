@@ -1,0 +1,24 @@
+{
+  "Name": "A simultaneous electroencephalography, electrocardiography, and RGB video dataset of yoga practicioners during concentration and mind wandering tasks (volume 7)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Kashevnik, Alexey",
+    "Glekler, Eduard",
+    "Nekrasova, Elena",
+    "Brak, Ivan",
+    "Shoshina, Irina"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.15438513",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.15438513"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/doi/10.5281/zenodo.15438513"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
