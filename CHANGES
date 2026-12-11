@@ -1,3 +1,6 @@
+1.0.3 2026-12-11
+  - Unannex 4 BrainVision header/marker file(s) (*.vhdr/*.vmrk) into regular Git (100644) per .gitattributes and bump Version to 1.0.3.
+
 1.0.2 2026-12-11
   - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata, BrainVision header/marker files, and NeuralReport outputs in regular Git.
   - Pin SourceDatasets Version (1), add Scientific Data DOI (10.1038/s41597-026-07209-z), clarify volume 7 scope (2 of 49 study participants), and add St. Petersburg FRC RAS ethics committee approval (protocol 7 from 26.06.2025).
