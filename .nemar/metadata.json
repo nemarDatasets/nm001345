@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A simultaneous electroencephalography, electrocardiography, and RGB video dataset of yoga practicioners during concentration and mind wandering tasks (volume 7)",
-  "description": "A BIDS-formatted subset (volume 7) of a multimodal dataset of simultaneous EEG, ECG, and RGB video recordings from yoga practitioners performing concentration and mind-wandering tasks. This volume contains 4 BrainVision recordings from 2 participants, about 3.1 hours in total, sampled at 2048 Hz. It is part of a larger study of 49 participants.",
-  "methods_description": "EEG and ECG were recorded with Brain Products equipment at a sampling rate of 2048 Hz during concentration and mind-wandering tasks. Recordings are stored in BrainVision format with markers listed in events.tsv. Ethical approval and informed consent were obtained from all participants.",
+  "description": "A BIDS-formatted subset (volume 7) of a multimodal dataset of yoga practitioners performing concentration and mind-wandering tasks. It contains 4 simultaneous EEG and ECG recordings from 2 participants, about 3.1 hours in total, sampled at 2048 Hz with a Brain Products system. The data are repackaged from the Zenodo release and are part of a larger study of 49 participants that also includes RGB video.",
+  "methods_description": "EEG and ECG were recorded simultaneously with a Brain Products system at 2048 Hz and stored in BrainVision format. Recordings were made during concentration and mind-wandering tasks (rec001-rec003). RGB video was also acquired in the original study. Ethical approval and informed consent were obtained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +19,13 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "ECG"
     },
     {
-      "term": "Yoga",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
+      "term": "yoga"
     },
     {
       "term": "mind wandering"
@@ -39,7 +34,12 @@
       "term": "concentration"
     },
     {
-      "term": "video"
+      "term": "RGB video"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -82,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fe9ebb8ca9a93a0b31b5d66e5e987951a56c814329cca489dce370abcb2031b7"
+  "source_hash": "8ea95a6778ddfc739166bf3e9ca28d2bfdf1d3443f6b2620bf7a950ff5d38905"
 }
