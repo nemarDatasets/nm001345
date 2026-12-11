@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A simultaneous electroencephalography, electrocardiography, and RGB video dataset of yoga practicioners during concentration and mind wandering tasks (volume 7)",
-  "description": "A BIDS-formatted subset (volume 7) of a multimodal dataset of yoga practitioners performing concentration and mind-wandering tasks. It contains 4 simultaneous EEG and ECG recordings from 2 participants, about 3.1 hours in total, sampled at 2048 Hz with a Brain Products system. The data are repackaged from the Zenodo release and are part of a larger study of 49 participants that also includes RGB video.",
-  "methods_description": "EEG and ECG were recorded simultaneously with a Brain Products system at 2048 Hz and stored in BrainVision format. Recordings were made during concentration and mind-wandering tasks (rec001-rec003). RGB video was also acquired in the original study. Ethical approval and informed consent were obtained.",
+  "description": "A BIDS-formatted subset (volume 7) of a multimodal dataset of simultaneous EEG, ECG, and RGB video recorded from yoga practitioners during concentration and mind-wandering tasks. This volume contains 4 BrainVision EEG recordings from 2 participants, sampled at 2048 Hz with a Brain Products system, totaling about 3.1 hours. It is drawn from a full study of 49 participants.",
+  "methods_description": "EEG and physiological signals were recorded with Brain Products equipment at 2048 Hz in BrainVision format while yoga practitioners performed concentration and mind-wandering tasks (rec001-rec003). The upstream Zenodo recordings were converted one-to-one into BIDS, with event markers also listed in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,9 @@
       "term": "EEG"
     },
     {
-      "term": "ECG"
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     },
     {
       "term": "yoga"
@@ -34,12 +36,7 @@
       "term": "concentration"
     },
     {
-      "term": "RGB video"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "video"
     }
   ],
   "related_identifiers": [
@@ -82,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8ea95a6778ddfc739166bf3e9ca28d2bfdf1d3443f6b2620bf7a950ff5d38905"
+  "source_hash": "3d2e93c0268f89faad27aff1899feefddc4637fdb407f6e82f4da314796d0fff"
 }
