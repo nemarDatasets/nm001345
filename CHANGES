@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata, BrainVision header/marker files, and NeuralReport outputs in regular Git.
+  - Pin SourceDatasets Version (1), add Scientific Data DOI (10.1038/s41597-026-07209-z), clarify volume 7 scope (2 of 49 study participants), and add St. Petersburg FRC RAS ethics committee approval (protocol 7 from 26.06.2025).
+  - Remove templated conversion wording from README and CHANGES and bump Version to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +13,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-06
-  - NEMAR BIDS conversion of A simultaneous electroencephalography, electrocardiography, and RGB video dataset of yoga practicioners during concentration and mind wandering tasks (volume 7) (DOI 10.5281/zenodo.15438513): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of A simultaneous electroencephalography, electrocardiography, and RGB video dataset of yoga practicioners during concentration and mind wandering tasks (volume 7) (DOI 10.5281/zenodo.15438513): initial NEMAR BIDS conversion.

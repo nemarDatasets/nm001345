@@ -13,12 +13,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.15438513",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.15438513"
+      "URL": "https://zenodo.org/records/15438513",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-07209-z",
     "https://zenodo.org/doi/10.5281/zenodo.15438513"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The St. Petersburg Federal Research Center of the Russian Academy of Sciences ethics committee provided ethical approval for acquiring the experiments and data capturing, including confirmation that informed consent for participation and data sharing was obtained from each participant (protocol 7 from 26.06.2025; Kashevnik et al., Scientific Data 13:850, 2026, doi:10.1038/s41597-026-07209-z)."
+  ]
 }
